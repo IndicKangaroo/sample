@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Andromeda Deep Zoom</title>
+  <script src="https://openseadragon.github.io/openseadragon/openseadragon.min.js"></script>
+  <style>
+    #openseadragon {
+      width: 100vw;
+      height: 100vh;
+      background-color: black;
+    }
+  </style>
+</head>
+<body>
+  <div id="openseadragon"></div>
+
+  <script>
+    var viewer = OpenSeadragon({
+      id: "openseadragon",
+      prefixUrl: "https://openseadragon.github.io/openseadragon/images/",
+      tileSources: "tiles.dzi",   // 👈 make sure this matches your new dzi
+      showNavigator: true,
+      immediateRender: true,
+      blendTime: 0.1
+    });
+
+  </script>
+</body>
+</html>
